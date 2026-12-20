@@ -1,4 +1,3 @@
-import os
 def final_price(amount: int) -> int:
     """Return the order amount with a 5 % discount applied when amount >= 5000.
 
